@@ -1,0 +1,8 @@
+{
+  "default_region": "us-east-1",
+  "default_audit_bucket": "enterprise-ipv6-migration-audit",
+  "lease_ttl_seconds": 25,
+  "max_grace_seconds": 900,
+  "utc_window_start_hour": 1,
+  "utc_window_end_hour": 23
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ipv6SegmentRequest",
+  "type": "object",
+  "required": ["segment_id", "ipv6_prefix", "transition_mode", "estate_tier", "bgp_asn"],
+  "additionalProperties": false,
+  "properties": {
+    "segment_id": { "type": "string", "minLength": 3 },
+    "ipv6_prefix": { "type": "string", "pattern": "^2001:db8:[0-9a-fA-F:]+::/64$" },
+    "transition_mode": { "type": "string", "enum": ["dual-stack", "ipv6-only-edge", "nat64-dns64"] },
+    "estate_tier": { "type": "string", "enum": ["prod-core", "edge-ingress", "shared-services"] },
+    "bgp_asn": { "type": "integer", "minimum": 64512, "maximum": 65534 }
+  }
+}

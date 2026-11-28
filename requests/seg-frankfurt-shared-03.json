@@ -1,0 +1,7 @@
+{
+  "segment_id": "seg-frankfurt-shared-03",
+  "ipv6_prefix": "2001:db8:1003::/64",
+  "transition_mode": "nat64-dns64",
+  "estate_tier": "shared-services",
+  "bgp_asn": 65103
+}

@@ -1,0 +1,7 @@
+{
+  "segment_id": "seg-lagos-core-01",
+  "ipv6_prefix": "2001:db8:1001::/64",
+  "transition_mode": "dual-stack",
+  "estate_tier": "prod-core",
+  "bgp_asn": 65101
+}

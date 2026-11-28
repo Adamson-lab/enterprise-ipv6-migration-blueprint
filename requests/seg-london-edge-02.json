@@ -1,0 +1,7 @@
+{
+  "segment_id": "seg-london-edge-02",
+  "ipv6_prefix": "2001:db8:1002::/64",
+  "transition_mode": "ipv6-only-edge",
+  "estate_tier": "edge-ingress",
+  "bgp_asn": 65102
+}

@@ -1,0 +1,5 @@
+{
+  "dual-stack": { "ipv4_retained": true, "ipv6_required": true, "dns64_required": false },
+  "ipv6-only-edge": { "ipv4_retained": false, "ipv6_required": true, "dns64_required": true },
+  "nat64-dns64": { "ipv4_retained": true, "ipv6_required": true, "dns64_required": true }
+}
